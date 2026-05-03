@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Font links-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Glowify</title>
+  
+    <link rel="stylesheet" href="./Assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar: Changed bg to white and added shadow for separation -->
+    <nav class="relative  border-b border-gray-100 shadow-sm sticky top-0 z-50 bg-transparent backdrop-blur-sm ">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <div class="flex-shrink-0 w-32 md:w-40 flex items-center z-50">
+          <img src="./Assets/images/logo.png" alt="Logo" class="w-full h-auto">
+        </div>
+
+        <div class="flex lg:hidden z-50">
+          <label for="menu-toggle" class="cursor-pointer p-2 rounded-md hover:bg-gray-100 transition">
+            <svg class="w-8 h-8 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </label>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="peer hidden" />
+
+        <div class="hidden peer-checked:flex lg:flex absolute lg:static top-full left-0 w-full lg:w-auto bg-white lg:bg-transparent flex-col lg:flex-row items-center gap-6 md:gap-8 lg:gap-10 p-8 md:p-0 shadow-2xl lg:shadow-none z-40 border-t lg:border-none border-gray-100">
+          
+          <div class="hidden lg:flex items-center gap-3 border border-pink-200 rounded-full px-4 py-1.5 w-48 xl:w-60">
+            <i class="bi bi-search text-gray-400"></i>
+            <span class="text-gray-400 text-sm">Search Skincare</span>
+          </div>
+
+          <a href="./index.html" class="hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Home</a>
+          
+         
+          <div class="relative group">
+            <button class="flex items-center gap-1 text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider transition-colors">
+              Shop
+           
+            </button>
+
+            
+            <div class="absolute left-1/2 -translate-x-1/2 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-[60] overflow-hidden">
+              <div class="py-2">
+               <div class="px-4 py-2 text-md font-bold  uppercase tracking-widest">Category</div>
+                
+                <a href="eyemakeup.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Eye Makeup</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="./fragrance.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Fragrance</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="haircare.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Hair Care</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="lipstick.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Lipsticks</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="nails.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Nails</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="#" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Skincare</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="./offers.html" class="text-gray-600 text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Offers</a>
+          <a href="./about.html" class="text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">About</a>
+          <a href="./contact.html" class="text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Contact</a>
+        </div>
+
+        <div class="hidden lg:flex gap-4 lg:gap-7 items-center">
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 group transition shadow-sm">
+            <a href="./cart.html"><i class="bi bi-cart3 text-xl group-hover:text-pink-500"></i></a>
+          </div>
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 transition shadow-sm">
+           <a href=""> <i class="bi bi-heart-fill text-pink-500 text-xl"></i></a>
+          </div>
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 group transition shadow-sm">
+            <a href="./login.html"><i class="bi bi-person text-xl group-hover:text-pink-500"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+  <div class="max-w-7xl mx-auto px-4 py-12 relative group">
+  <!-- Main Banner Container -->
+  <div class="relative overflow-hidden rounded-[40px] shadow-2xl h-[300px] md:h-[500px]">
+    
+    <!-- The Slider Wrapper -->
+    <div id="promo-slider" class="flex transition-transform duration-700 ease-in-out h-full w-[200%] transform translate-x-0">
+      
+      <!-- SLIDE 1 -->
+      <div class="w-1/2 h-full relative overflow-hidden">
+        <img src="./Assets/images/offer-banner.png" alt="Promo 1" class="w-full h-full object-cover">
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="w-1/2 h-full relative overflow-hidden">
+        <img src="./Assets/images/offer-banner-2.png" alt="Promo 2" class="w-full h-full object-cover">
+      </div>
+      
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button onclick="changeSlide(0)" class="absolute left-6 top-1/2 -translate-y-1/2 bg-white/30 hover:bg-white text-gray-800 rounded-full p-4 backdrop-blur-md z-30 transition-all shadow-xl">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+    </button>
+    
+    <button onclick="changeSlide(1)" class="absolute right-6 top-1/2 -translate-y-1/2 bg-white/30 hover:bg-white text-gray-800 rounded-full p-4 backdrop-blur-md z-30 transition-all shadow-xl">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+</div>
+<!--Section 2-->
+
+<div class="max-w-7xl mx-auto px-4 py-12 font-sans">
+  <!-- Section Heading -->
+  <h2 class="text-2xl font-bold text-gray-800 mb-8">Buy 1 Get 1 Free</h2>
+
+  <!-- Product Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    
+    <!-- Card 1 -->
+    <div class="group flex flex-col gap-4">
+      <div class="relative rounded-[2rem] overflow-hidden aspect-square bg-[#ffcc5c]">
+        <img src="./Assets/images/offer-1.webp" alt="Vitamin C" 
+             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+      </div>
+      <div class="px-1">
+        <h3 class="text-lg font-bold text-gray-900">Vitamin C+ SPF Duo</h3>
+        <p class="text-sm text-gray-500">Daily Production Bundle</p>
+        <div class="flex items-center gap-2 mt-1">
+          <span class="text-[#e91e63] font-bold">₹350</span>
+          <span class="text-gray-300 line-through text-sm">₹500</span>
+        </div>
+        <button class="mt-4 w-full border-2 border-pink-100 py-3 rounded-2xl font-bold text-gray-700 hover:bg-[#e91e63] hover:text-white transition-all duration-300 shadow-sm">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="group flex flex-col gap-4">
+      <div class="relative rounded-[2rem] overflow-hidden aspect-square bg-[#b8d8ba]">
+        <img src="./Assets/images/offer-2.webp" alt="Cleaning Oil" 
+             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+      </div>
+      <div class="px-1">
+        <h3 class="text-lg font-bold text-gray-900">Cleaning oil + Palm set</h3>
+        <p class="text-sm text-gray-500">Double Cleanse Method</p>
+        <div class="flex items-center gap-2 mt-1">
+          <span class="text-[#e91e63] font-bold">₹350</span>
+          <span class="text-gray-300 line-through text-sm">₹500</span>
+        </div>
+        <button class="mt-4 w-full border-2 border-pink-100 py-3 rounded-2xl font-bold text-gray-700 hover:bg-[#e91e63] hover:text-white transition-all duration-300 shadow-sm">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group flex flex-col gap-4">
+      <div class="relative rounded-[2rem] overflow-hidden aspect-square bg-[#2b1a5a]">
+        <img src="./Assets/images/offer-3.avif" alt="Hyaluronic Acid" 
+             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+      </div>
+      <div class="px-1">
+        <h3 class="text-lg font-bold text-gray-900">Hyaluronic Acid + Mist</h3>
+        <p class="text-sm text-gray-500">Hydration Powerhouse</p>
+        <div class="flex items-center gap-2 mt-1">
+          <span class="text-[#e91e63] font-bold">₹350</span>
+          <span class="text-gray-300 line-through text-sm">₹500</span>
+        </div>
+        <button class="mt-4 w-full border-2 border-pink-100 py-3 rounded-2xl font-bold text-gray-700 hover:bg-[#e91e63] hover:text-white transition-all duration-300 shadow-sm">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="max-w-7xl mx-auto px-4 py-12">
+  <!-- Main Container -->
+  <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16 bg-white rounded-3xl p-6 md:p-10 shadow-sm">
+    
+    <!-- Left: Product Image -->
+    <div class="w-full md:w-1/2">
+      <div class="rounded-[2.5rem] overflow-hidden shadow-2xl transition-transform duration-500 hover:scale-[1.02]">
+        <img src="./Assets/images/offer-4.png" alt="Midnight Repair Set" class="w-full h-auto object-cover">
+      </div>
+    </div>
+
+    <!-- Right: Content -->
+    <div class="w-full md:w-1/2 flex flex-col items-start">
+      <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6 tracking-tight">
+        Exclusive Kit: The Midnight Repair Set
+      </h2>
+      
+      <p class="text-gray-600 leading-relaxed mb-8 text-lg">
+        A curated collection of our most powerful overnight treatments. 
+        Include a full size Retinol Serum, Silk eye mask, and Deep 
+        hydration night cream.
+      </p>
+
+      <!-- Pricing Info -->
+      <div class="flex items-center gap-4 mb-8">
+        <span class="text-[#e91e63] text-2xl font-bold">₹350</span>
+        <span class="text-gray-300 line-through text-lg">₹500</span>
+        <span class="text-gray-600 font-medium bg-gray-50 px-3 py-1 rounded-lg">Save 35%</span>
+      </div>
+
+      <!-- Action Button -->
+      <button class="w-full md:w-auto bg-[#e91e63] text-white text-lg font-bold px-12 py-4 rounded-2xl shadow-[0_10px_20px_rgba(233,30,99,0.3)] hover:bg-[#d81b60] hover:-translate-y-1 transition-all active:scale-95">
+        Claim This Offer
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+<div class="max-w-6xl mx-auto px-4 py-12">
+  <!-- Main Container with Gradient and Texture -->
+  <div class="relative overflow-hidden bg-gradient-to-r from-[#ed4a91] via-[#f13a86] to-[#e91e63] rounded-[20px] px-6 py-12 md:py-16 text-center text-white shadow-2xl">
+    
+    <!-- Subtle Grain/Noise Overlay -->
+    <div class="absolute inset-0 opacity-20 pointer-events-none" 
+         style="background-image: url('https://grains.com'); mix-blend-mode: overlay;"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-2xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold mb-3 tracking-wide">Join The Inner Circle</h2>
+      <p class="text-sm md:text-base font-light mb-8 opacity-90">
+        Sign up to receive early access to new launches, exclusive offers and skincare tips.
+      </p>
+
+      <!-- Form Container -->
+      <form class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <input 
+          type="email" 
+          placeholder="Enter Your Email" 
+          class="w-full sm:w-80 px-6 py-3 bg-white rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-pink-300 transition-all shadow-inner"
+        >
+        <button 
+          type="submit" 
+          class="w-full sm:w-auto bg-white text-[#e91e63] font-bold px-10 py-3 rounded-full hover:bg-pink-50 transition-colors shadow-md active:scale-95"
+        >
+          Register
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<footer class="relative bg-white pt-20">
+  <!-- Wavy Top Divider -->
+  <div class="absolute top-0 left-0 w-full overflow-hidden leading-[0] rotate-180">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="relative block w-[calc(100%+1.3px)] h-[80px] fill-[#f13a86]">
+      <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+  </div>
+
+  <!-- Footer Content Container -->
+  <div class="bg-[#f13a86] text-white pb-16 pt-10">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+      
+      <!-- Logo and Address -->
+      <div class="flex flex-col items-center md:items-start">
+        <div class="bg-white rounded-full p-4 w-50 h-50 flex items-center justify-center mb-6 shadow-lg">
+          <img src="./Assets/images/logo.png" alt="Glowify Logo" class="w-full h-auto">
+        </div>
+        <p class="text-sm opacity-90 text-center md:text-left md:text-xl leading-relaxed">
+          3rd Floor, Valasaravakam,<br>
+          Chennai - 600800
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="text-center md:text-left">
+        <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+        <ul class="space-y-3 opacity-90 text-sm md:text-xl">
+          <li><a href="#" class="hover:underline transition-all">Shop</a></li>
+          <li><a href="#" class="hover:underline transition-all">New Arrivals</a></li>
+          <li><a href="#" class="hover:underline transition-all">Offers</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="text-center md:text-left">
+        <h3 class="text-lg md:text-xl font-bold mb-6">Support</h3>
+        <ul class="space-y-3 opacity-90 text-sm md:text-xl">
+          <li><a href="#" class="hover:underline transition-all">About</a></li>
+          <li><a href="#" class="hover:underline transition-all">Contact</a></li>
+          <li><a href="#" class="hover:underline transition-all">Terms & Conditions</a></li>
+          <li><a href="#" class="hover:underline transition-all">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="text-center md:text-left">
+        <h3 class="text-lg font-bold md:text-xl mb-6">Social Media</h3>
+        <div class="flex justify-center md:justify-start gap-4 md:text-xl">
+          <a href="#" class="hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="./Assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</body>
+
+</html>

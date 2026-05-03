@@ -1,0 +1,128 @@
+*{
+    box-sizing: border-box;
+   
+}
+body{
+    width: 90%;
+    margin: auto;
+}
+
+
+  @keyframes slide-carousel {
+    /* Slide 1 - Stay for 25% of the time */
+    0%, 25% { transform: translateX(0); }
+    
+    /* Transition to Slide 2 */
+    30%, 55% { transform: translateX(-33.333%); }
+    
+    /* Transition to Slide 3 */
+    60%, 85% { transform: translateX(-66.666%); }
+    
+    /* Loop back to Slide 1 */
+    100% { transform: translateX(0); }
+  }
+
+  .animate-carousel {
+    animation: slide-carousel 15s infinite ease-in-out;
+  }
+
+
+@keyframes swap-and-hold-A {
+  0%, 40% { transform: translate(-20%, -20%); z-index: 10; } /* Start Top-Left (Back) and HOLD */
+  50% { transform: translate(20%, 20%); z-index: 10; }     /* Move to Bottom-Right */
+  60%, 90% { transform: translate(20%, 20%); z-index: 30; } /* HOLD at Bottom-Right & SWAP to Front */
+  100% { transform: translate(-20%, -20%); z-index: 30; }    /* Return to Top-Left (Front) */
+}
+
+@keyframes swap-and-hold-B {
+  0%, 40% { transform: translate(20%, 20%); z-index: 30; }  /* Start Bottom-Right (Front) and HOLD */
+  50% { transform: translate(-20%, -20%); z-index: 30; }    /* Move to Top-Left */
+  60%, 90% { transform: translate(-20%, -20%); z-index: 10; } /* HOLD at Top-Left & SWAP to Back */
+  100% { transform: translate(20%, 20%); z-index: 10; }     /* Return to Bottom-Right (Back) */
+}
+
+.animate-swap-a {
+  animation: swap-and-hold-A 3s ease-in-out infinite;
+}
+
+.animate-swap-b {
+  animation: swap-and-hold-B 3s ease-in-out infinite;
+}
+
+ 
+
+@keyframes scroll-linear {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Moves exactly half the width of the track (the length of one card set) */
+    transform: translateX(calc(-50% - 1rem)); 
+  }
+}
+
+.animate-scroll-linear {
+  display: flex;
+  width: max-content;
+  animation: scroll-linear 20s linear infinite;
+}
+/*Card flip*/
+/* This targets the image inside the card when hovered */
+.flip-on-hover:hover img {
+  transform: scaleX(-1);
+}
+
+/* This ensures the image moves slowly and returns to normal smoothly */
+.flip-on-hover img {
+  transition: transform 0.8s ease-in-out;
+}
+/*Flower girl animation*/
+@keyframes revealIn {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.reveal-item {
+  animation: revealIn 0.8s ease-out forwards; /* 'forwards' keeps them visible */
+}
+
+/*coustomer car*/
+  /* Content 1 fades in, stays, then fades out */
+  @keyframes contentFade {
+    0%, 10% { opacity: 0; transform: translateY(10px); }
+    15%, 45% { opacity: 1; transform: translateY(0); }
+    50%, 100% { opacity: 0; transform: translateY(-10px); }
+  }
+
+  /* Content 2 waits, then fades in when 1 is gone */
+  @keyframes contentFadeDelayed {
+    0%, 55% { opacity: 0; transform: translateY(10px); }
+    60%, 90% { opacity: 1; transform: translateY(0); }
+    95%, 100% { opacity: 0; transform: translateY(-10px); }
+  }
+
+  .animate-content-fade {
+    animation: contentFade 12s infinite ease-in-out;
+  }
+
+  .animate-content-fade-delayed {
+    animation: contentFadeDelayed 12s infinite ease-in-out;
+  }
+
+    @keyframes swing {
+    0% { transform: rotate(-10deg); }
+    50% { transform: rotate(10deg); }
+    100% { transform: rotate(-10deg); }
+  }
+
+  .animate-swing {
+    /* origin-top ensures it swings from the top center */
+    transform-origin: top center;
+    animation: swing 3s ease-in-out infinite;
+  }

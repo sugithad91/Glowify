@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Font links-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Glowify</title>
+  
+    <link rel="stylesheet" href="./Assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar: Changed bg to white and added shadow for separation -->
+    <nav class="relative  border-b border-gray-100 shadow-sm sticky top-0 z-50 bg-transparent backdrop-blur-sm ">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <div class="flex-shrink-0 w-32 md:w-40 flex items-center z-50">
+          <img src="./Assets/images/logo.png" alt="Logo" class="w-full h-auto">
+        </div>
+
+        <div class="flex lg:hidden z-50">
+          <label for="menu-toggle" class="cursor-pointer p-2 rounded-md hover:bg-gray-100 transition">
+            <svg class="w-8 h-8 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </label>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="peer hidden" />
+
+        <div class="hidden peer-checked:flex lg:flex absolute lg:static top-full left-0 w-full lg:w-auto bg-white lg:bg-transparent flex-col lg:flex-row items-center gap-6 md:gap-8 lg:gap-10 p-8 md:p-0 shadow-2xl lg:shadow-none z-40 border-t lg:border-none border-gray-100">
+          
+          <div class="hidden lg:flex items-center gap-3 border border-pink-200 rounded-full px-4 py-1.5 w-48 xl:w-60">
+            <i class="bi bi-search text-gray-400"></i>
+            <span class="text-gray-400 text-sm">Search Skincare</span>
+          </div>
+
+          <a href="./index.html" class="text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Home</a>
+          
+         
+          <div class="relative group">
+            <a href="./shop.html"><button class="flex items-center gap-1 text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider transition-colors">
+              Shop
+           
+            </button></a>
+
+            
+            <div class="absolute left-1/2 -translate-x-1/2 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-[60] overflow-hidden">
+              <div class="py-2">
+                <div class="px-4 py-2 text-md font-bold  uppercase tracking-widest">Category</div>
+                
+                <a href="eyemakeup.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Eye Makeup</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="./fragrance.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Fragrance</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="haircare.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Hair Care</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="lipstick.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Lipsticks</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="nails.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Nails</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="#" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Skincare</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="./offers.html" class="text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Offers</a>
+          <a href="./about.html" class="text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">About</a>
+          <a href="./contact.html" class="text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Contact</a>
+        </div>
+
+        <div class="hidden lg:flex gap-4 lg:gap-7 items-center">
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 group transition shadow-sm">
+            <a href="./cart.html"><i class="bi bi-cart3 text-xl group-hover:text-pink-500"></i></a>
+          </div>
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 transition shadow-sm">
+           <a href=""> <i class="bi bi-heart-fill text-pink-500 text-xl"></i></a>
+          </div>
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 group transition shadow-sm">
+            <a href="./login.html"><i class="bi bi-person text-xl group-hover:text-pink-500"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+</nav>
+
+<div class="bg-gray-50 min-h-screen p-6 font-sans">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-8">
+    
+   <aside class="w-64 bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+  
+  <!-- Brand Dropdown -->
+  <div class="mb-4">
+    <button onclick="toggleDropdown('brand-list', 'brand-arrow')" class="flex w-full items-center justify-between rounded-lg bg-gray-50 p-3 text-sm font-medium text-gray-700 hover:bg-gray-100">
+      <span>Brand</span>
+      <svg id="brand-arrow" class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+    </button>
+    
+    <div id="brand-list" class="mt-2 hidden space-y-2 pl-2">
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Glowify
+      </label>
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> LuxeAura
+      </label>
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Velveté
+      </label>
+       <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Elan Beauty
+      </label>
+       <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Aural.ips
+      </label>
+    </div>
+  </div>
+
+  <!-- Color Dropdown -->
+  <div class="mb-4">
+    <button onclick="toggleDropdown('color-list', 'color-arrow')" class="flex w-full items-center justify-between rounded-lg bg-gray-50 p-3 text-sm font-medium text-gray-700 hover:bg-gray-100">
+      <span>Color</span>
+      <svg id="color-arrow" class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+    </button>
+    
+    <div id="color-list" class="mt-2 hidden space-y-2 pl-2">
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Classic Red
+      </label>
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Cherry Red
+      </label>
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Wine Red
+      </label>
+       <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Baby Pink
+      </label>
+       <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Rose Pink
+      </label>
+    </div>
+  </div>
+
+  <div class="mb-4">
+    <button onclick="toggleDropdown('discount-list', 'discount-arrow')" class="flex w-full items-center justify-between rounded-lg bg-gray-50 p-3 text-sm font-medium text-gray-700 hover:bg-gray-100">
+      <span>Discount </span>
+      <svg id="discount-arrow" class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+    </button>
+    
+    <div id="discount-list" class="mt-2 hidden space-y-2 pl-2">
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> 10-20%
+      </label>
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> 20-50%
+      </label>
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> 50% & Above 
+      </label>
+       <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Buy 1 Get 1
+      </label>
+       <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> Flat 100% off
+      </label>
+    </div>
+  </div>
+
+  <div class="mb-4">
+    <button onclick="toggleDropdown('price-list', 'price-arrow')" class="flex w-full items-center justify-between rounded-lg bg-gray-50 p-3 text-sm font-medium text-gray-700 hover:bg-gray-100">
+      <span>Price</span>
+      <svg id="price-arrow" class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+    </button>
+    
+    <div id="price-list" class="mt-2 hidden space-y-2 pl-2">
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> ₹0 - ₹499
+      </label>
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> ₹500 - ₹799
+      </label>
+      <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> ₹800 - ₹1,099
+      </label>
+       <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+        <input type="checkbox" class="h-4 w-4 rounded border-gray-300 accent-pink-500"> ₹1,100 & Above
+      </label>
+      
+    </div>
+  </div>
+
+</aside>
+
+     <!-- Main Content -->
+    <main class="flex-1">
+      <div class="flex justify-between items-center mb-8">
+        <h1 class="text-2xl font-bold text-gray-800">Haircare</h1>
+        <button class="flex items-center gap-2 border px-4 py-2 rounded-lg text-sm bg-white hover:bg-gray-50">
+          Sort By <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"></path></svg>
+        </button>
+      </div>
+
+          <!-- Dynamic Product Grid -->
+      <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Product Card 1 -->
+      <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/hc-1.webp" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Loreal</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">L'Oreal Paris Hyaluran Moisture 72H Moisture Filling Shampoo.</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.8</span>
+          </div>
+          <span class=" text-xs md:text-lg">(214 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹799</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 2 (New) -->
+       <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+       
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/hc-2.webp" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Dysan</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Dysan Airwrap  i.d <br>Multi style an dryer.</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.7</span>
+          </div>
+          <span class=" text-xs md:text-lg">(168 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹1,299</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 3 (Trending) -->
+    <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        
+     
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/hc-3.webp" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Urban</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Urban Yag Makemebold 7-in-1 Multi Air styler</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.6</span>
+          </div>
+          <span class=" text-xs md:text-lg">(214 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹1,099</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/hc-4.webp" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Bambae</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Bambae Hairess Ionic 3-in-1 Hot air brush Hair Dryer.</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.9</span>
+          </div>
+          <span class=" text-xs md:text-lg">(97 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹699</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 4 (New) -->
+       <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/hc-4.webp" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Nivea</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Haed and Shoulders smooth silky Anti dandruf shampoo</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.7</span>
+          </div>
+          <span class=" text-xs md:text-lg">(186 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹749</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 6 (Trending) -->
+    <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        
+       
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/hc-6.webp" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Darthri</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed"> Darthri Hair care <br> Plus.</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.8</span>
+          </div>
+          <span class=" text-xs md:text-lg">(132 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹599</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>  
+      </div>
+    </main>
+  </div>
+</div>
+
+
+
+
+<footer class="relative bg-white pt-20">
+  <!-- Wavy Top Divider -->
+  <div class="absolute top-0 left-0 w-full overflow-hidden leading-[0] rotate-180">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="relative block w-[calc(100%+1.3px)] h-[80px] fill-[#f13a86]">
+      <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+  </div>
+
+  <!-- Footer Content Container -->
+  <div class="bg-[#f13a86] text-white pb-16 pt-10">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+      
+      <!-- Logo and Address -->
+      <div class="flex flex-col items-center md:items-start">
+        <div class="bg-white rounded-full p-4 w-50 h-50 flex items-center justify-center mb-6 shadow-lg">
+          <img src="./Assets/images/logo.png" alt="Glowify Logo" class="w-full h-auto">
+        </div>
+        <p class="text-sm opacity-90 text-center md:text-left md:text-xl leading-relaxed">
+          3rd Floor, Valasaravakam,<br>
+          Chennai - 600800
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="text-center md:text-left">
+        <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+        <ul class="space-y-3 opacity-90 text-sm md:text-xl">
+          <li><a href="#" class="hover:underline transition-all">Shop</a></li>
+          <li><a href="#" class="hover:underline transition-all">New Arrivals</a></li>
+          <li><a href="#" class="hover:underline transition-all">Offers</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="text-center md:text-left">
+        <h3 class="text-lg md:text-xl font-bold mb-6">Support</h3>
+        <ul class="space-y-3 opacity-90 text-sm md:text-xl">
+          <li><a href="#" class="hover:underline transition-all">About</a></li>
+          <li><a href="#" class="hover:underline transition-all">Contact</a></li>
+          <li><a href="#" class="hover:underline transition-all">Terms & Conditions</a></li>
+          <li><a href="#" class="hover:underline transition-all">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="text-center md:text-left">
+        <h3 class="text-lg font-bold md:text-xl mb-6">Social Media</h3>
+        <div class="flex justify-center md:justify-start gap-4 md:text-xl">
+          <a href="#" class="hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="./Assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</body>
+
+</html>

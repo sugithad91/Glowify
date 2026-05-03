@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Font links-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Glowify</title>
+  
+    <link rel="stylesheet" href="./Assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar: Changed bg to white and added shadow for separation -->
+    <nav class="relative  border-b border-gray-100 shadow-sm sticky top-0 z-50 bg-transparent backdrop-blur-sm ">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <div class="flex-shrink-0 w-32 md:w-40 flex items-center z-50">
+          <img src="./Assets/images/logo.png" alt="Logo" class="w-full h-auto">
+        </div>
+
+        <div class="flex lg:hidden z-50">
+          <label for="menu-toggle" class="cursor-pointer p-2 rounded-md hover:bg-gray-100 transition">
+            <svg class="w-8 h-8 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </label>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="peer hidden" />
+
+        <div class="hidden peer-checked:flex lg:flex absolute lg:static top-full left-0 w-full lg:w-auto bg-white lg:bg-transparent flex-col lg:flex-row items-center gap-6 md:gap-8 lg:gap-10 p-8 md:p-0 shadow-2xl lg:shadow-none z-40 border-t lg:border-none border-gray-100">
+          
+          <div class="hidden lg:flex items-center gap-3 border border-pink-200 rounded-full px-4 py-1.5 w-48 xl:w-60">
+            <i class="bi bi-search text-gray-400"></i>
+            <span class="text-gray-400 text-sm">Search Skincare</span>
+          </div>
+
+          <a href="./index.html" class="text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Home</a>
+          
+         
+          <div class="relative group">
+            <button class="flex items-center gap-1 text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider transition-colors">
+              Shop
+           
+            </button>
+
+            
+            <div class="absolute left-1/2 -translate-x-1/2 mt-2 w-56 bg-white rounded-xl shadow-2xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-[60] overflow-hidden">
+              <div class="py-2">
+                <div class="px-4 py-2 text-md font-bold  uppercase tracking-widest">Category</div>
+                
+                <a href="eyemakeup.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Eye Makeup</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="./fragrance.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Fragrance</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="haircare.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Hair Care</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="lipstick.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Lipsticks</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="nails.html" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Nails</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+                <a href="#" class="flex justify-between items-center px-4 py-2.5 hover:bg-gray-50 text-gray-700 transition-colors">
+                  <span class="text-sm md:text-lg">Skincare</span>
+                  <i class="bi bi-chevron-right text-[10px] text-gray-400"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="./offers.html" class="text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Offers</a>
+          <a href="./about.html" class="text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">About</a>
+          <a href="./contact.html" class="text-gray-600 hover:text-pink-500 font-medium text-xl md:text-sm lg:text-base xl:text-lg uppercase tracking-wider">Contact</a>
+        </div>
+
+        <div class="hidden lg:flex gap-4 lg:gap-7 items-center">
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 group transition shadow-sm">
+            <a href="./cart.html"><i class="bi bi-cart3 text-xl group-hover:text-pink-500"></i></a>
+          </div>
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 transition shadow-sm">
+           <a href=""> <i class="bi bi-heart-fill text-pink-500 text-xl"></i></a>
+          </div>
+          <div class="border  rounded-full w-10 h-10 flex items-center justify-center cursor-pointer hover:border-pink-500 group transition shadow-sm">
+            <a href="./login.html"><i class="bi bi-person text-xl group-hover:text-pink-500"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+  <!-- Added mt-10 and px-6 to center and separate the banner -->
+  <div class="w-full flex flex-col items-center mt-10">
+      
+      <!-- Changed to aspect-[21/9] for a professional wider look -->
+      <section class="w-full max-w-7xl overflow-hidden rounded-lg h-[300px] md:h-[500px] relative aspect-[21/9]">
+          
+          <div class="flex w-[300%] h-full animate-carousel hover:[animation-play-state:paused]">
+              
+              <!-- Slide 1 -->
+              <div class="w-1/3 h-full relative">
+                  <img src="./Assets/images/scroll-img-1.png" class="w-full h-full object-cover">
+                  <div class="absolute inset-0 flex items-center px-10 md:px-20 text-White top-50 rounded-lg">
+                        <button class="group relative md:px-20 md:py-2 
+                        font-semibold text-lg text-White   bg-pink-600
+                        rounded-xl overflow-hidden transition-colors duration-300 ease-in-out">
+                        <span class="absolute inset-0 w-full h-full bg-[#B7104D] -translate-x-full 
+                        transition-transform duration-300 ease-out group-hover:translate-x-0"></span>
+                        <span class="relative z-10 text-white">Shop Now</span>
+                        
+                        </button>
+                  </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="w-1/3 h-full relative">
+                  <img src="./Assets/images/scroll-img-2.png" class="w-full h-full object-cover">
+                  <div class="absolute inset-0 flex items-center px-10 md:px-20 text-White top-50 rounded-lg">
+                     
+                      <button class="group relative md:px-20 md:py-2 
+                        font-semibold text-lg text-White   bg-pink-600
+                        rounded-xl overflow-hidden transition-colors duration-300 ease-in-out">
+                        <span class="absolute inset-0 w-full h-full bg-[#B7104D] -translate-x-full 
+                        transition-transform duration-300 ease-out group-hover:translate-x-0"></span>
+                        <span class="relative z-10 text-white">Shop Now</span>
+                        
+                        </button>
+                  </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="w-1/3 h-full relative">
+                  <img src="./Assets/images/scroll-img-3.png" class="w-full h-full object-cover">
+                  <div class="absolute inset-0 flex items-center px-10 md:px-20 text-White top-50 rounded-lg">
+                        <button class="group relative md:px-20 md:py-2 
+                        font-semibold text-lg text-White   bg-pink-600
+                        rounded-xl overflow-hidden transition-colors duration-300 ease-in-out">
+                        <span class="absolute inset-0 w-full h-full bg-[#B7104D] -translate-x-full 
+                        transition-transform duration-300 ease-out group-hover:translate-x-0"></span>
+                        <span class="relative z-10 text-white">Shop Now</span>
+                        </button>
+                  </div>
+              </div>
+              
+          </div>
+
+          <!-- Arrows -->
+          <button class="absolute left-6 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center shadow-lg z-10 hover:bg-white transition-all">
+            <i class="bi bi-chevron-left text-xl"></i>
+          </button>
+          <button class="absolute right-6 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center shadow-lg z-10 hover:bg-white transition-all">
+            <i class="bi bi-chevron-right text-xl"></i>
+          </button>
+      </section>
+
+  </div>
+
+  <!-- About Section Wrapper -->
+<section class="max-w-7xl mx-auto px-6 md:mt-10 md:px-12 ">
+    
+    <!-- Title -->
+    <h2 class="text-center md:text-2xl md:text-3xl font-medium text-gray-800 my-5">
+        Where Luxury Meets Skin Science
+    </h2>
+
+    <!-- Content Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap- items-center">
+        
+<div class="relative h-[250px] w-full md:my-15 flex items-center justify-center">
+    
+    <!-- Image 1 -->
+    <div class="absolute w-2/3 aspect-[4/2.5] rounded-[2.5rem] overflow-hidden shadow-xl animate-swap-a">
+        <img src="./Assets/images/hero-1.webp" class="w-full h-full object-cover">
+    </div>
+    
+    <!-- Image 2 -->
+    <div class="absolute w-2/3 aspect-[4/2.5] rounded-[2.5rem] overflow-hidden shadow-2xl  animate-swap-b">
+        <img src="./Assets/images/hero-2.jpg" class="w-full h-full object-cover">
+    </div>
+
+</div>
+        <!-- Right Column: Description -->
+        <div class="lg:pl-10">
+            <p class="text-gray-600 leading-relaxed text-lg md:text-xl">
+                At <span class="font-semibold text-gray-800">Glowify</span>, we believe oily skin deserves premium care. 
+                Our dermatologist-tested formula blends advanced ingredients with elegant skincare 
+                innovation — giving you confidence without compromise.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<div class="bg-white py-16 overflow-hidden">
+  <h2 class="text-center text-2xl md:text-3xl font-semibold mb-12 text-gray-800 tracking-tight">
+    Powered by Performance Ingredients
+  </h2>
+
+  <!-- The Viewport -->
+  <div class="relative w-full flex overflow-hidden">
+    
+    <!-- The Scrolling Track -->
+    <div class="flex gap-8 animate-scroll-linear hover:[animation-play-state:paused] py-4">
+      
+      <!-- FIRST SET OF CARDS -->
+      <div class="min-w-[300px] md:min-w-[450px] bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+        <img src="./Assets/images/p1.png" class="w-full h-64 object-cover">
+        <div class="p-6 text-center text-white">
+          <h3 class="text-xl font-bold">Charcoal Complex</h3>
+          <p class="text-gray-400 text-sm">Deeply cleanses pores and removes impurities.</p>
+        </div>
+      </div>
+
+      <div class="min-w-[300px] md:min-w-[450px] bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+        <img src="./Assets/images/p2.png" class="w-full h-64 object-cover">
+        <div class="p-6 text-center text-white">
+          <h3 class="text-xl font-bold">Hyaluronic Acid</h3>
+          <p class="text-gray-400 text-sm">Provides hydration without heaviness.</p>
+        </div>
+      </div>
+
+      <div class="min-w-[300px] md:min-w-[450px] bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+        <img src="./Assets/images/p3.png" class="w-full h-64 object-cover">
+        <div class="p-6 text-center text-white">
+          <h3 class="text-xl font-bold">Botanical Extracts</h3>
+          <p class="text-gray-400 text-sm">Refines pores and balances skin tone.</p>
+        </div>
+      </div>
+      <div class="min-w-[300px] md:min-w-[450px] bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+        <img src="./Assets/images/p4.png" class="w-full h-64 object-cover">
+        <div class="p-6 text-center text-white">
+          <h3 class="text-xl font-bold">Niacinamide</h3>
+          <p class="text-gray-400 text-sm">Refines pores and balances skin tone.</p>
+        </div>
+      </div>
+
+      <!-- SECOND SET (Exact Duplicate for seamless loop) -->
+      <div class="min-w-[300px] md:min-w-[450px] bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+        <img src="./Assets/images/p1.png" class="w-full h-64 object-cover">
+        <div class="p-6 text-center text-white">
+          <h3 class="text-xl font-bold">Charcoal Complex</h3>
+          <p class="text-gray-400 text-sm">Deeply cleanses pores and removes impurities.</p>
+        </div>
+      </div>
+
+      <div class="min-w-[300px] md:min-w-[450px] bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+        <img src="./Assets/images/p2.png" class="w-full h-64 object-cover">
+        <div class="p-6 text-center text-white">
+          <h3 class="text-xl font-bold">Hyaluronic Acid</h3>
+          <p class="text-gray-400 text-sm">Provides hydration without heaviness.</p>
+        </div>
+      </div>
+
+      <div class="min-w-[300px] md:min-w-[450px] bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+        <img src="./Assets/images/p3.png" class="w-full h-64 object-cover">
+        <div class="p-6 text-center text-white">
+          <h3 class="text-xl font-bold">Botanical Extracts</h3>
+          <p class="text-gray-400 text-sm">Refines pores and balances skin tone.</p>
+        </div>
+      </div>
+      <div class="min-w-[300px] md:min-w-[450px] bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+        <img src="./Assets/images/p4.png" class="w-full h-64 object-cover">
+        <div class="p-6 text-center text-white">
+          <h3 class="text-xl font-bold">Niacinamide</h3>
+          <p class="text-gray-400 text-sm">Refines pores and balances skin tone.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!--card grid-->
+
+<section class="bg-white py-16 px-4">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-center text-2xl md:text-3xl font-bold mb-12 text-gray-800">Featured Products</h2>
+
+    <!-- Responsive Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Product Card 1 -->
+      <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/1.png" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Glow Matte Lipstick — Rose Bliss</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Ultra-smooth matte finish with 12-hour long wear.</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.8</span>
+          </div>
+          <span class=" text-xs md:text-lg">(214 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹799</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 2 (New) -->
+       <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+       
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/2.png" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Radient Glow Serum</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Brighten Skin and boosts <br>natural glow.</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.7</span>
+          </div>
+          <span class=" text-xs md:text-lg">(168 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹1,299</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 3 (Trending) -->
+    <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        
+     
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/3.png" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Velvet Touch Foundation</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Lightweight coverage with flawless finish</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.6</span>
+          </div>
+          <span class=" text-xs md:text-lg">(214 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹1,099</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/4.png" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Blush & Bloom Cheek tint</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Natural rosy tint for fresh everyday look.</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.9</span>
+          </div>
+          <span class=" text-xs md:text-lg">(97 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹699</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 4 (New) -->
+       <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/5.png" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Luxe Shine Lip Gloss - Crystal Pink</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Non Sticky gloss with high shine finish and nourishing formula</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.7</span>
+          </div>
+          <span class=" text-xs md:text-lg">(186 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹749</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 6 (Trending) -->
+    <div class="bg-white  rounded-3xl p-6 border-2 border-pink-100 shadow-[0_10px_30px_rgba(255,182,193,0.3)] hover:shadow-[0_10px_40px_rgba(255,182,193,0.7)]  transition-transform duration-500 ease-out 
+            hover:-translate-y-4 hover:border-pink-500 transition-shadow relative">
+        
+       
+        <div class="h-48 flex items-center justify-center mb-6 mt-4">
+          <img src="./Assets/images/6.png" class="h-full object-contain" alt="Lipstick">
+        </div>
+        <h3 class="text-gray-800 font-medium text-lg ">Hydrating Glow face Mist</h3>
+        <p class=" text-sm md:text-lg  leading-relaxed">Refreshes , hydrate and sets makeup for all-day glow.</p>
+      
+        <div class="flex items-center gap-2 mb-2">
+          <div class="flex  text-xs">
+            <i class="bi bi-star-fill md:text-lg text-yellow-400"></i>
+            <span class=" font-bold md:text-lg ">4.8</span>
+          </div>
+          <span class=" text-xs md:text-lg">(132 Reviews)</span>
+        </div>
+        <p class="text-gray-800 font-bold mb-2">Price: <span class="text-pink-600">₹599</span></p>
+        <div class="flex gap-3">
+          <button class="flex-1 bg-pink-600 text-white font-bold py-3 rounded-xl hover:bg-pink-700 transition-colors shadow-lg shadow-pink-200">
+            Add to cart
+          </button>
+          <button class="w-12 h-12 flex items-center justify-center border-2 border-black rounded-full text-pink-500 hover:bg-pink-50 transition-colors">
+            <i class="bi bi-heart-fill"></i>
+          </button>
+        </div>
+      </div>
+
+
+       
+    </div>
+
+  </div>
+</section>
+
+<!--carosal-->
+
+<div class="max-w-6xl mx-auto px-4 py-12 relative group">
+  <h2 class="text-2xl font-bold text-center mb-8">Top Categories</h2>
+  
+  <!-- Slider Container -->
+  <div class="overflow-hidden">
+    <div id="slider" class="flex transition-transform duration-500 ease-in-out gap-6">
+      <!-- Card Template (Repeat for all categories) -->
+      <div class="min-w-full md:min-w-[calc(25%-1.25rem)] bg-white rounded-2xl p-6 shadow-xl border border-gray-400 flex flex-col items-center text-center flip-on-hover">
+        <img src="./Assets/images/c1.png" alt="Skincare" class=" object-contain hover: mb-4 " >
+        <h3 class="text-xl font-bold mb-1">Lipsticks</h3>
+        <p class=" text-md mb-6">Vibrant and Bold Color</p>
+        <button class="bg-[#e91e63] text-white px-8 py-2 rounded-lg font-semibold hover:bg-[#d81b60] transition-colors ">Shop Now</button>
+      </div>
+
+        <div class="min-w-full md:min-w-[calc(25%-1.25rem)] bg-white rounded-2xl p-6 shadow-xl border border-gray-400 flex flex-col items-center text-center flip-on-hover">
+        <img src="./Assets/images/c2.png" alt="Skincare" class=" object-contain mb-4 ">
+        <h3 class="text-xl font-bold mb-1">Skincare</h3>
+        <p class=" text-md mb-6">Hydrating Essentials</p>
+        <button class="bg-[#e91e63] text-white px-8 py-2 rounded-lg font-semibold hover:bg-[#d81b60] transition-colors">Shop Now</button>
+      </div>
+
+        <div class="min-w-full md:min-w-[calc(25%-1.25rem)] bg-white rounded-2xl p-6 shadow-xl border border-gray-400 flex flex-col items-center text-center flip-on-hover">
+        <img src="./Assets/images/c3.png" alt="Skincare" class=" object-contain mb-4">
+        <h3 class="text-xl font-bold mb-1">Eye Makeup</h3>
+        <p class=" text-md mb-6">Shadows and Liners</p>
+        <button class="bg-[#e91e63] text-white px-8 py-2 rounded-lg font-semibold hover:bg-[#d81b60] transition-colors">Shop Now</button>
+      </div>
+       <div class="min-w-full md:min-w-[calc(25%-1.25rem)] bg-white rounded-2xl p-6 shadow-xl border border-gray-400 flex flex-col items-center text-center flip-on-hover">
+        <img src="./Assets/images/c4.png" alt="Skincare" class=" object-contain mb-4">
+        <h3 class="text-xl font-bold mb-1">Hare Care </h3>
+        <p class="text-md mb-6">Shampoos and Oils</p>
+        <button class="bg-[#e91e63] text-white px-8 py-2 rounded-lg font-semibold hover:bg-[#d81b60] transition-colors">Shop Now</button>
+      </div>
+
+       <div class="min-w-full md:min-w-[calc(25%-1.25rem)] bg-white rounded-2xl p-6 shadow-xl border border-gray-400 flex flex-col items-center text-center flip-on-hover">
+        <img src="./Assets/images/c5.png" alt="Skincare" class="object-contain mb-4">
+        <h3 class="text-xl font-bold mb-1">Fragrance </h3>
+        <p class="text-gray-500 text-sm mb-6">Luxurious Scents</p>
+        <button class="bg-[#e91e63] text-white px-8 py-2 rounded-lg font-semibold hover:bg-[#d81b60] transition-colors">Shop Now</button>
+      </div>
+
+
+       <div class="min-w-full md:min-w-[calc(25%-1.25rem)] bg-white rounded-2xl p-6 shadow-xl border border-gray-400 flex flex-col items-center text-center flip-on-hover">
+        <img src="./Assets/images/c6.png" alt="Skincare" class=" object-contain mb-4">
+        <h3 class="text-xl font-bold mb-1">Nails</h3>
+        <p class="text-gray-500 text-sm mb-6">Polish and Manicure</p>
+        <button class="bg-[#e91e63] text-white px-8 py-2 rounded-lg font-semibold hover:bg-[#d81b60] transition-colors">Shop Now</button>
+      </div>
+
+       <div class="min-w-full md:min-w-[calc(25%-1.25rem)] bg-white rounded-2xl p-6 shadow-xl border border-gray-400 flex flex-col items-center text-center flip-on-hover">
+        <img src="./Assets/images/c1.png" alt="Skincare" class="object-contain mb-4">
+        <h3 class="text-xl font-bold mb-1">Lipsticks</h3>
+        <p class=" text-md mb-6">Vibrant and Bold Color</p>
+        <button class="bg-[#e91e63] text-white px-8 py-2 rounded-lg font-semibold hover:bg-[#d81b60] transition-colors">Shop Now</button>
+      </div>
+
+        <div class="min-w-full md:min-w-[calc(25%-1.25rem)] bg-white rounded-2xl p-6 shadow-xl border border-gray-400 flex flex-col items-center text-center flip-on-hover">
+        <img src="./Assets/images/c3.png" alt="Skincare" class=" object-contain mb-4">
+        <h3 class="text-xl font-bold mb-1">Skincare</h3>
+        <p class=" text-md mb-6">Hydrating Essentials</p>
+        <button class="bg-[#e91e63] text-white px-8 py-2 rounded-lg font-semibold hover:bg-[#d81b60] transition-colors">Shop Now</button>
+      </div>
+
+
+
+    </div>
+  </div>
+
+  <!-- Navigation Arrows -->
+  <button id="prevBtn" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 bg-white shadow-md rounded-full p-3 hover:bg-gray-50 disabled:opacity-0 transition-all">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+  </button>
+  <button id="nextBtn" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 bg-white shadow-md rounded-full p-3 hover:bg-gray-50 transition-all">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+  </button>
+</div>
+
+<!-- Why Glowify Section -->
+ 
+<div class="max-w-6xl mx-auto px-4 py-8 md:py-16 flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 overflow-hidden">
+  
+  <!-- Left Side: Circular Scalloped Flower -->
+  <!-- Responsive sizes: w-[300px] on mobile, w-[450px] on desktop -->
+  <div class="relative flex items-center justify-center w-[300px] h-[300px] md:w-[450px] md:h-[450px] shrink-0">
+    <!-- Perfectly Round Scalloped SVG -->
+    <div class="absolute inset-0 animate-[spin_30s_linear_infinite]">
+      <svg viewBox="0 0 200 200" xmlns="http://w3.org" class="w-full h-full fill-[#ff3385]">
+        <path d="M100,10 C108,10 112,18 120,18 C128,18 132,10 140,12 C148,14 152,22 158,26 C164,30 172,30 178,36 C184,42 184,50 188,58 C192,66 198,70 198,80 C198,90 190,94 190,102 C190,110 198,114 198,124 C198,134 192,138 188,146 C184,154 184,162 178,168 C172,174 164,174 158,178 C152,182 148,190 140,192 C132,194 128,186 120,186 C112,186 108,194 100,194 C92,194 88,186 80,186 C72,186 68,194 60,192 C52,190 48,182 42,178 C36,174 28,174 22,168 C16,162 16,154 12,146 C8,138 2,134 2,124 C2,114 10,110 10,102 C10,94 2,90 2,80 C2,70 8,66 12,58 C16,50 16,42 22,36 C28,30 36,30 42,26 C48,22 52,14 60,12 C68,10 72,18 80,18 C88,18 92,10 100,10 Z" />
+      </svg>
+    </div>
+    
+    <!-- Character Image: Sized smaller for mobile -->
+    <img src="./Assets/images/flower-girl.png" alt="Character" class="relative z-10 w-[240px] md:w-[350px] h-auto pointer-events-none drop-shadow-2xl">
+  </div>
+
+  <!-- Right Side: Staggered Points -->
+  <div class="flex flex-col gap-4 md:gap-6 w-full max-w-lg">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2 md:mb-4 text-center md:text-left">Why Glowify</h2>
+    
+    <!-- Point 1 -->
+    <div class="reveal-item flex items-center bg-white border-[2px] md:border-[3px] border-[#ffb6c1] rounded-full px-5 md:px-8 py-3 md:py-4 shadow-lg w-full" style="animation-delay: 0.5s;">
+        <span class="text-2xl md:text-4xl font-bold text-[#ff3385] italic mr-4 md:mr-6">01</span>
+        <span class="text-base md:text-xl font-bold text-gray-700">Clean Beauty Promise</span>
+    </div>
+
+    <!-- Point 2 (Indented only on Desktop) -->
+    <div class="reveal-item flex items-center justify-end bg-white border-[2px] md:border-[3px] border-[#ffb6c1] rounded-full px-5 md:px-8 py-3 md:py-4 shadow-lg w-full md:w-[90%] md:self-end" style="animation-delay: 1.2s;">
+        <span class="text-base md:text-xl font-bold text-gray-700 mr-4 md:mr-6">Proven Results</span>
+        <span class="text-2xl md:text-4xl font-bold text-[#ff3385] italic">02</span>
+    </div>
+
+    <!-- Point 3 -->
+    <div class="reveal-item flex items-center bg-white border-[2px] md:border-[3px] border-[#ffb6c1] rounded-full px-5 md:px-8 py-3 md:py-4 shadow-lg w-full" style="animation-delay: 1.9s;">
+        <span class="text-2xl md:text-4xl font-bold text-[#ff3385] italic mr-4 md:mr-6">03</span>
+        <span class="text-base md:text-xl font-bold text-gray-700">Expert Formulated</span>
+    </div>
+
+    <!-- Point 4 (Indented only on Desktop) -->
+    <div class="reveal-item flex items-center justify-end bg-white border-[2px] md:border-[3px] border-[#ffb6c1] rounded-full px-5 md:px-8 py-3 md:py-4 shadow-lg w-full md:w-[90%] md:self-end" style="animation-delay: 2.6s;">
+        <span class="text-base md:text-xl font-bold text-gray-700 mr-4 md:mr-6">Sustainable Beauty</span>
+        <span class="text-2xl md:text-4xl font-bold text-[#ff3385] italic">04</span>
+    </div>
+  </div>
+</div>
+
+<!--Coustomer feedback-->
+
+<div class="max-w-6xl mx-auto px-4 py-12">
+  <h2 class="text-2xl font-bold text-center mb-8">Happy Customers</h2>
+
+  <!-- Static Card Shell -->
+  <div class="relative bg-white rounded-2xl shadow-xl border border-gray-100 p-8 h-[450px] md:h-[350px] max-w-4xl mx-auto overflow-hidden">
+    
+    <!-- Customer 1 Content -->
+    <div class="absolute inset-0 p-8 flex flex-col items-center text-center animate-content-fade">
+      <div class="w-20 h-20 rounded-full border-2 border-[#e91e63] p-1 mb-4">
+        <img src="./Assets/images/cs-2.jpg" class="w-full h-full rounded-full object-cover" alt="Customer">
+      </div>
+      <div class="flex text-yellow-400 mb-4">★★★★★</div>
+      <p class="text-gray-600 italic mb-6">"I have very oily, acne-prone skin and Glowify changed everything. It feels lightweight and absorbs instantly."</p>
+      <p class="font-bold text-gray-800 mt-auto self-end">- Ananya R., Bangalore</p>
+    </div>
+
+    <!-- Customer 2 Content -->
+    <div class="absolute inset-0 p-8 flex flex-col items-center text-center animate-content-fade-delayed">
+      <div class="w-20 h-20 rounded-full border-2 border-[#e91e63] p-1 mb-4">
+        <img src="./Assets/images/cs-1.webp" class="w-full h-full rounded-full object-cover" alt="Customer">
+      </div>
+      <div class="flex text-yellow-400 mb-4">★★★★★</div>
+      <p class="text-gray-600 italic mb-6">"Finally found products that actually work for my sensitive skin. The results are visible within a week!"</p>
+      <p class="font-bold text-gray-800 mt-auto self-end">- Priya., Chennai</p>
+    </div>
+
+  </div>
+</div>
+
+
+<!--register-->
+
+<div class="max-w-6xl mx-auto px-4 py-12">
+  <!-- Main Container with Gradient and Texture -->
+  <div class="relative overflow-hidden bg-gradient-to-r from-[#ed4a91] via-[#f13a86] to-[#e91e63] rounded-[20px] px-6 py-12 md:py-16 text-center text-white shadow-2xl">
+    
+    <!-- Subtle Grain/Noise Overlay -->
+    <div class="absolute inset-0 opacity-20 pointer-events-none" 
+         style="background-image: url('https://grains.com'); mix-blend-mode: overlay;"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-2xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold mb-3 tracking-wide">Join The Inner Circle</h2>
+      <p class="text-sm md:text-base font-light mb-8 opacity-90">
+        Sign up to receive early access to new launches, exclusive offers and skincare tips.
+      </p>
+
+      <!-- Form Container -->
+      <form class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <input 
+          type="email" 
+          placeholder="Enter Your Email" 
+          class="w-full sm:w-80 px-6 py-3 bg-white rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-pink-300 transition-all shadow-inner"
+        >
+        <button 
+          type="submit" 
+          class="w-full sm:w-auto bg-white text-[#e91e63] font-bold px-10 py-3 rounded-full hover:bg-pink-50 transition-colors shadow-md active:scale-95"
+        >
+          Register
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="max-w-5xl mx-auto px-4 py-20">
+  <!-- Main Container: Flex-col on mobile, Flex-row on desktop -->
+  <div class="relative bg-[#fce4ec] rounded-t-full min-h-[500px] md:h-[500px] pt-24 md:pt-16 pb-12 px-6 flex flex-col md:flex-row items-center justify-between overflow-visible">
+    
+    <!-- Left Image (Character): Much wider/larger -->
+    <div class="w-full md:w-[35%] flex justify-center md:justify-start z-10 order-2 md:order-1 mt-8 md:mt-0">
+      <img src="./Assets/images/sale-1.png" alt="Glowify Girl" 
+           class="w-[280px] md:w-[550px] md:h-[490px] max-w-none transform md:-translate-x-12 drop-shadow-xl">
+    </div>
+
+    <!-- Center Content & Animated Tag -->
+    <div class="w-full md:flex-1 flex flex-col items-center text-center relative z-20 order-1 md:order-2">
+      
+      <!-- Swinging Flash Sale Tag (Responsive Position) -->
+      <div class="absolute -top-32 md:-top-30 animate-swing origin-top">
+        <div class="relative bg-[#f13a86] text-white px-8 py-10 rounded-b-3xl shadow-xl flex flex-col items-center min-w-[140px]">
+          <div class="w-4 h-4 bg-[#fce4ec] rounded-full absolute top-3"></div>
+          <span class="text-xs font-bold uppercase tracking-widest mb-1">Flash Sale</span>
+          <span class="text-5xl font-black">50%</span>
+          <span class="text-xl font-bold">Off</span>
+        </div>
+      </div>
+
+      <!-- Quote and Button -->
+      <div class="mt-24 md:mt-24">
+        <p class="text-xl md:text-3xl font-semibold text-gray-800 mb-6 leading-tight">
+          "Glow Confidently every Day"
+        </p>
+        <button class="bg-[#e91e63] text-white px-12 py-4 rounded-2xl font-bold text-lg shadow-lg hover:bg-[#d81b60] transition-all active:scale-95">
+          Shop Now
+        </button>
+      </div>
+    </div>
+
+    <!-- Right Image (Products): Increased size -->
+    <div class="w-full md:w-[35%] flex justify-center md:justify-end mt-12 md:mt-0 z-10 order-3">
+      <img src="./Assets/images/sale-2.png" alt="Products" 
+           class="w-[250px] md:w-[250px] max-w-none transform md:translate-x-8 drop-shadow-2xl">
+    </div>
+  </div>
+</div>
+
+<footer class="relative bg-white pt-20">
+  <!-- Wavy Top Divider -->
+  <div class="absolute top-0 left-0 w-full overflow-hidden leading-[0] rotate-180">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="relative block w-[calc(100%+1.3px)] h-[80px] fill-[#f13a86]">
+      <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+  </div>
+
+  <!-- Footer Content Container -->
+  <div class="bg-[#f13a86] text-white pb-16 pt-10">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+      
+      <!-- Logo and Address -->
+      <div class="flex flex-col items-center md:items-start">
+        <div class="bg-white rounded-full p-4 w-50 h-50 flex items-center justify-center mb-6 shadow-lg">
+          <img src="./Assets/images/logo.png" alt="Glowify Logo" class="w-full h-auto">
+        </div>
+        <p class="text-sm opacity-90 text-center md:text-left md:text-xl leading-relaxed">
+          3rd Floor, Valasaravakam,<br>
+          Chennai - 600800
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="text-center md:text-left">
+        <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+        <ul class="space-y-3 opacity-90 text-sm md:text-xl">
+          <li><a href="#" class="hover:underline transition-all">Shop</a></li>
+          <li><a href="#" class="hover:underline transition-all">New Arrivals</a></li>
+          <li><a href="#" class="hover:underline transition-all">Offers</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="text-center md:text-left">
+        <h3 class="text-lg md:text-xl font-bold mb-6">Support</h3>
+        <ul class="space-y-3 opacity-90 text-sm md:text-xl">
+          <li><a href="#" class="hover:underline transition-all">About</a></li>
+          <li><a href="#" class="hover:underline transition-all">Contact</a></li>
+          <li><a href="#" class="hover:underline transition-all">Terms & Conditions</a></li>
+          <li><a href="#" class="hover:underline transition-all">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="text-center md:text-left">
+        <h3 class="text-lg font-bold md:text-xl mb-6">Social Media</h3>
+        <div class="flex justify-center md:justify-start gap-4 md:text-xl">
+          <a href="#" class="hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="./Assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</body>
+
+</html>
